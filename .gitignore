@@ -1,0 +1,6 @@
+*.zip
+/data
+/.venv
+/splits
+/results
+
