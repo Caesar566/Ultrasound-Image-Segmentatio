@@ -8,3 +8,7 @@ __pycache__
 *.pyc
 *.pyo
 *.pyd
+/tmp
+tmp
+results_*
+*.tar.gz
