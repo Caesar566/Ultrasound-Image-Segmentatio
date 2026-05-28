@@ -1,14 +1,49 @@
-*.zip
-/data
-/.venv
-/splits
-/results
-/checkpoints
-__pycache__
-*.pyc
+# Python
+__pycache__/
+*.py[cod]
 *.pyo
 *.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/
+Dataset_BUSI_with_GT/
+
+# Model weights
+pretrained/
+checkpoints/
+*.pth
+*.pt
+*.onnx
+*.ckpt
+
+# Results and logs
+results/
+runs/
+logs/
+*.log
+events.out.tfevents*
+
+# Docker / cache
+.cache/
+*.tar
+*.tar.gz
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
 /tmp
 tmp
 results_*
-*.tar.gz
+*.zip
